@@ -89,7 +89,6 @@
 			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorLight/FCP_Combat_Armor_Chestpiece_Modular_Light</wornGraphicPath>
 			<layers>
-				<li>Shell</li>
 				<li>Middle</li>
 			</layers>
 			<tags>
@@ -149,7 +148,6 @@
 			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorSturdy/FCP_Combat_Armor_Chestpiece_Modular_Sturdy</wornGraphicPath>
 			<layers>
-				<li>Shell</li>
 				<li>Middle</li>
 			</layers>
 			<tags>
@@ -208,12 +206,170 @@
 			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorHeavy/FCP_Combat_Armor_Chestpiece_Modular_Heavy</wornGraphicPath>
 			<layers>
-				<li>Shell</li>
 				<li>Middle</li>
 			</layers>
 			<tags>
 				<li>FCP_Combat_Armor_Modular</li>
 			</tags>
+			<defaultOutfitTags>
+				<li>FCP_Combat_Armors</li>
+			</defaultOutfitTags>
+		</apparel>
+		<comps>
+			<li Class="FCP.Core.CompProperties_LabelColored">
+				<rarity>Rare</rarity>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- Combat Armor Light Shoulder Pads -->
+
+	<ThingDef ParentName="FCP_Armor_Machineable_Base">
+		<defName>FCP_Apparel_Combat_Armor_Shoulder_Pads_Light</defName>
+		<description>Shoulder pads made from the same defensive polymer plates as the light combat armor. They strap on over the chest piece and give the shoulders an extra layer of protection.</description>
+		<label>Combat Armor Light Shoulder Pads</label>
+		<smeltable>false</smeltable>
+		<graphicData>
+			<texPath>Things/Apparel/Wasteland_Apparel/CombatArmorLight/FCP_Combat_Armor_Shoulderpiece_Modular_Light</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<workSkill>Crafting</workSkill>
+			<skillRequirements>
+				<Crafting>5</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		</recipeMaker>
+		<costList>
+			<Steel>15</Steel>
+		</costList>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToMake>3000</WorkToMake>
+			<Mass>1.0</Mass>
+			<MarketValue>90</MarketValue>
+			<ArmorRating_Sharp>0.57</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.24</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.21</ArmorRating_Heat>
+			<Insulation_Cold>1</Insulation_Cold>
+			<Insulation_Heat>2</Insulation_Heat>
+			<EquipDelay>0.6</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Shoulders</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorLight/FCP_Combat_Armor_Shoulderpiece_Modular_Light</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>FCP_Combat_Armors</li>
+			</defaultOutfitTags>
+		</apparel>
+		<comps>
+			<li Class="FCP.Core.CompProperties_LabelColored">
+				<rarity>Common</rarity>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- Combat Armor Sturdy Shoulder Pads -->
+
+	<ThingDef ParentName="FCP_Armor_Machineable_Base">
+		<defName>FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy</defName>
+		<description>Shoulder pads made from the same defensive polymer plates as the sturdy combat armor. They strap on over the chest piece and give the shoulders and arms an extra layer of protection.</description>
+		<label>Combat Armor Sturdy Shoulder Pads</label>
+		<smeltable>false</smeltable>
+		<graphicData>
+			<texPath>Things/Apparel/Wasteland_Apparel/CombatArmorLight/FCP_Combat_Armor_Shoulderpiece_Modular_Light</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<workSkill>Crafting</workSkill>
+			<skillRequirements>
+				<Crafting>6</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		</recipeMaker>
+		<costList>
+			<Steel>20</Steel>
+		</costList>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToMake>3000</WorkToMake>
+			<Mass>1.5</Mass>
+			<MarketValue>160</MarketValue>
+			<ArmorRating_Sharp>0.57</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.23</ArmorRating_Heat>
+			<Insulation_Cold>2</Insulation_Cold>
+			<Insulation_Heat>2</Insulation_Heat>
+			<EquipDelay>0.6</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorLight/FCP_Combat_Armor_Shoulderpiece_Modular_Light</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>FCP_Combat_Armors</li>
+			</defaultOutfitTags>
+		</apparel>
+		<comps>
+			<li Class="FCP.Core.CompProperties_LabelColored">
+				<rarity>Rare</rarity>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- Combat Armor Heavy Shoulder Pads -->
+
+	<ThingDef ParentName="FCP_Armor_Machineable_Base">
+		<defName>FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy</defName>
+		<description>Shoulder pads made from the same defensive polymer plates as the heavy combat armor. They strap on over the chest piece and give the shoulders, arms and hands an extra layer of protection.</description>
+		<label>Combat Armor Heavy Shoulder Pads</label>
+		<smeltable>false</smeltable>
+		<graphicData>
+			<texPath>Things/Apparel/Wasteland_Apparel/CombatArmorHeavy/FCP_Combat_Armor_Shoulderpiece_Modular_Heavy</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<workSkill>Crafting</workSkill>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		</recipeMaker>
+		<costList>
+			<Steel>25</Steel>
+		</costList>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToMake>3000</WorkToMake>
+			<Mass>2.0</Mass>
+			<MarketValue>250</MarketValue>
+			<ArmorRating_Sharp>0.61</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.29</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.27</ArmorRating_Heat>
+			<Insulation_Cold>2</Insulation_Cold>
+			<Insulation_Heat>3</Insulation_Heat>
+			<EquipDelay>0.6</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Hands</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorHeavy/FCP_Combat_Armor_Shoulderpiece_Modular_Heavy</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
 			<defaultOutfitTags>
 				<li>FCP_Combat_Armors</li>
 			</defaultOutfitTags>
