@@ -176,6 +176,45 @@
         </comps>
     </ThingDef>
 
+    <!-- Forest Service Combat Armor Helmet -->
+
+    <ThingDef ParentName="FCP_Armor_Helmet_Makeable_Base">
+        <defName>FCP_Apparel_Combat_Armor_Helmet_Forest_Service</defName>
+        <label>Forest Service Combat Armor Helmet</label>
+        <description>The combat armor helmet is the corresponding armor piece to the combat armor set. This model displays what is possibly a headlamp, attached to the left side above the brow line. This one is painted in the colors of the US Forest Service.</description>
+        <graphicData>
+            <texPath>Things/Apparel/Wasteland_Apparel/CombatArmorHelmetForestService/FCP_Combat_Armor_Helmet_Modular_Forest_Service</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <smeltable>false</smeltable>
+        <recipeMaker IsNull="True" />
+        <statBases>
+            <MaxHitPoints>80</MaxHitPoints>
+            <Mass>0.8</Mass>
+            <MarketValue>120</MarketValue>
+            <ArmorRating_Sharp>0.60</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.30</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.28</ArmorRating_Heat>
+            <Insulation_Cold>2</Insulation_Cold>
+            <Insulation_Heat>2</Insulation_Heat>
+            <EquipDelay>1.5</EquipDelay>
+        </statBases>
+        <apparel>
+            <bodyPartGroups>
+                <li>UpperHead</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorHelmetForestService/FCP_Combat_Armor_Helmet_Modular_Forest_Service</wornGraphicPath>
+            <layers>
+                <li>Overhead</li>
+            </layers>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_LabelColored">
+                <rarity>Common</rarity>
+            </li>
+        </comps>
+    </ThingDef>
+
     <!-- Reinforced Combat Armor Helmet -->
 
     <ThingDef ParentName="FCP_Armor_Helmet_Makeable_Base">

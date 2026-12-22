@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+	<!-- Strip Forest Service paint from Light Combat Armor -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Light_Forest_Service_Restore_Original</defName>
+		<label>strip Forest Service paint from light combat armor</label>
+		<description>Strip the Forest Service paint from light combat armor and return it to its original finish.</description>
+		<jobString>Stripping paint.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>800</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Light_Forest_Service</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Light>1</FCP_Apparel_Combat_Armor_Light>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<!-- Strip Forest Service paint from Sturdy Combat Armor -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Sturdy_Forest_Service_Restore_Original</defName>
+		<label>strip Forest Service paint from sturdy combat armor</label>
+		<description>Strip the Forest Service paint from sturdy combat armor and return it to its original finish.</description>
+		<jobString>Stripping paint.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>800</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Sturdy_Forest_Service</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Sturdy>1</FCP_Apparel_Combat_Armor_Sturdy>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<!-- Strip Forest Service paint from Heavy Combat Armor -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Heavy_Forest_Service_Restore_Original</defName>
+		<label>strip Forest Service paint from heavy combat armor</label>
+		<description>Strip the Forest Service paint from heavy combat armor and return it to its original finish.</description>
+		<jobString>Stripping paint.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>800</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Heavy_Forest_Service</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Heavy>1</FCP_Apparel_Combat_Armor_Heavy>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<!-- Paint Light Combat Armor Shoulder Pads to Forest Service -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Shoulder_Pads_Light_Forest_Service</defName>
+		<label>paint light combat armor shoulder pads (Forest Service)</label>
+		<description>Paint light combat armor shoulder pads in the colors of the US Forest Service.</description>
+		<jobString>Painting armor.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>400</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Shoulder_Pads_Light</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Shoulder_Pads_Light_Forest_Service>1</FCP_Apparel_Combat_Armor_Shoulder_Pads_Light_Forest_Service>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<!-- Strip Forest Service paint from Light Combat Armor Shoulder Pads -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Shoulder_Pads_Light_Forest_Service_Restore_Original</defName>
+		<label>strip Forest Service paint from light combat armor shoulder pads</label>
+		<description>Strip the Forest Service paint from light combat armor shoulder pads and return them to their original finish.</description>
+		<jobString>Stripping paint.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>400</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Shoulder_Pads_Light_Forest_Service</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Shoulder_Pads_Light>1</FCP_Apparel_Combat_Armor_Shoulder_Pads_Light>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<!-- Paint Sturdy Combat Armor Shoulder Pads to Forest Service -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Shoulder_Pads_Sturdy_Forest_Service</defName>
+		<label>paint sturdy combat armor shoulder pads (Forest Service)</label>
+		<description>Paint sturdy combat armor shoulder pads in the colors of the US Forest Service.</description>
+		<jobString>Painting armor.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>400</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy_Forest_Service>1</FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy_Forest_Service>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<!-- Strip Forest Service paint from Sturdy Combat Armor Shoulder Pads -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Shoulder_Pads_Sturdy_Forest_Service_Restore_Original</defName>
+		<label>strip Forest Service paint from sturdy combat armor shoulder pads</label>
+		<description>Strip the Forest Service paint from sturdy combat armor shoulder pads and return them to their original finish.</description>
+		<jobString>Stripping paint.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>400</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy_Forest_Service</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy>1</FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<!-- Paint Heavy Combat Armor Shoulder Pads to Forest Service -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Shoulder_Pads_Heavy_Forest_Service</defName>
+		<label>paint heavy combat armor shoulder pads (Forest Service)</label>
+		<description>Paint heavy combat armor shoulder pads in the colors of the US Forest Service.</description>
+		<jobString>Painting armor.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>400</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy_Forest_Service>1</FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy_Forest_Service>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<!-- Strip Forest Service paint from Heavy Combat Armor Shoulder Pads -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Shoulder_Pads_Heavy_Forest_Service_Restore_Original</defName>
+		<label>strip Forest Service paint from heavy combat armor shoulder pads</label>
+		<description>Strip the Forest Service paint from heavy combat armor shoulder pads and return them to their original finish.</description>
+		<jobString>Stripping paint.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>400</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy_Forest_Service</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy>1</FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<!-- Paint Combat Armor Helmet to Forest Service -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Helmet_Forest_Service</defName>
+		<label>paint combat armor helmet (Forest Service)</label>
+		<description>Paint a combat armor helmet in the colors of the US Forest Service.</description>
+		<jobString>Painting armor.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>400</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Helmet</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Helmet_Forest_Service>1</FCP_Apparel_Combat_Armor_Helmet_Forest_Service>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<!-- Strip Forest Service paint from Combat Armor Helmet -->
+
+	<RecipeDef>
+		<defName>FCP_Paint_Apparel_Combat_Armor_Helmet_Forest_Service_Restore_Original</defName>
+		<label>strip Forest Service paint from combat armor helmet</label>
+		<description>Strip the Forest Service paint from a combat armor helmet and return it to its original finish.</description>
+		<jobString>Stripping paint.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>400</workAmount>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>2</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FCP_Apparel_Combat_Armor_Helmet_Forest_Service</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<FCP_Apparel_Combat_Armor_Helmet>1</FCP_Apparel_Combat_Armor_Helmet>
+		</products>
+		<recipeUsers>
+			<li>FCP_Production_Armor_Workbench</li>
+		</recipeUsers>
+	</RecipeDef>
+
+</Defs>

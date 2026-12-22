@@ -106,6 +106,24 @@
 		</comps>
 	</ThingDef>
 
+	<!-- Combat Armor Light Forest Service -->
+
+	<ThingDef ParentName="FCP_Apparel_Combat_Armor_Light_Base_Craftable">
+		<defName>FCP_Apparel_Combat_Armor_Light_Forest_Service</defName>
+		<description>The combat armor was the standard-issue armor of the US army before the war. It is composed of armor plates made from defensive polymer attached to pieces of ballistic fibre. It offers more protection than metal armor, while being somewhat lighter. It is rare and expensive since few groups have the knowledge, and resources, to produce more and many suits are scavenged from pre-war military caches. While still rare, the light combat armor is the most available variant. It offers quite good protection while being lightweight. This set is painted in the colors of the US Forest Service, whose rangers patrolled the national forests of Appalachia before the bombs fell.</description>
+		<label>Forest Service Combat Armor Light</label>
+		<graphicData>
+			<texPath>Things/Apparel/Wasteland_Apparel/CombatArmorLightForestService/FCP_Combat_Armor_Chestpiece_Modular_Light_Forest_Service</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		</recipeMaker>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorLightForestService/FCP_Combat_Armor_Chestpiece_Modular_Light_Forest_Service</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
 	<!-- Combat Armor Sturdy -->
 
 	<ThingDef ParentName="FCP_Armor_Machineable_Base">
@@ -162,6 +180,24 @@
 				<rarity>Rare</rarity>
 			</li>
 		</comps>
+	</ThingDef>
+
+	<!-- Combat Armor Sturdy Forest Service -->
+
+	<ThingDef ParentName="FCP_Apparel_Combat_Armor_Sturdy_Base_Craftable">
+		<defName>FCP_Apparel_Combat_Armor_Sturdy_Forest_Service</defName>
+		<description>The combat armor was the standard-issue armor of the US army before the war. It is composed of armor plates made from defensive polymer attached to pieces of ballistic fibre. It offers more protection than metal armor, while being somewhat lighter. It is rare and expensive since few groups have the knowledge, and resources, to produce more and many suits are scavenged from pre-war military caches. Medium combat armor provides great protection, albeit it is quite heavy. It's best suited for warriors in the midst of battle. This set is painted in the colors of the US Forest Service, whose rangers patrolled the national forests of Appalachia before the bombs fell.</description>
+		<label>Forest Service Combat Armor Sturdy</label>
+		<graphicData>
+			<texPath>Things/Apparel/Wasteland_Apparel/CombatArmorSturdyForestService/FCP_Combat_Armor_Chestpiece_Modular_Sturdy_Forest_Service</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		</recipeMaker>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorSturdyForestService/FCP_Combat_Armor_Chestpiece_Modular_Sturdy_Forest_Service</wornGraphicPath>
+		</apparel>
 	</ThingDef>
 
 	<!-- Combat Armor Heavy-->
@@ -222,6 +258,24 @@
 		</comps>
 	</ThingDef>
 
+	<!-- Combat Armor Heavy Forest Service -->
+
+	<ThingDef ParentName="FCP_Apparel_Combat_Armor_Heavy_Base_Craftable">
+		<defName>FCP_Apparel_Combat_Armor_Heavy_Forest_Service</defName>
+		<description>The combat armor was the standard-issue armor of the US army before the war. It is composed of armor plates made from defensive polymer attached to pieces of ballistic fibre. It offers more protection than metal armor, while being somewhat lighter. It is rare and expensive since few groups have the knowledge, and resources, to produce more and many suits are scavenged from pre-war military caches. Exotic and powerful, heavy combat armor offers superior protection against all kinds of damage. Obviously, it is very heavy, but only power armor guards its wearer better against the perils of the wasteland. This set is painted in the colors of the US Forest Service, whose rangers patrolled the national forests of Appalachia before the bombs fell.</description>
+		<label>Forest Service Combat Armor Heavy</label>
+		<graphicData>
+			<texPath>Things/Apparel/Wasteland_Apparel/CombatArmorHeavyForestService/FCP_Combat_Armor_Chestpiece_Modular_Heavy_Forest_Service</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
+		</recipeMaker>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorHeavyForestService/FCP_Combat_Armor_Chestpiece_Modular_Heavy_Forest_Service</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
 	<!-- Combat Armor Light Shoulder Pads -->
 
 	<ThingDef ParentName="FCP_Armor_Machineable_Base">
@@ -260,6 +314,48 @@
 				<li>Shoulders</li>
 			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorLight/FCP_Combat_Armor_Shoulderpiece_Modular_Light</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>FCP_Combat_Armors</li>
+			</defaultOutfitTags>
+		</apparel>
+		<comps>
+			<li Class="FCP.Core.CompProperties_LabelColored">
+				<rarity>Common</rarity>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- Combat Armor Light Shoulder Pads Forest Service -->
+
+	<ThingDef ParentName="FCP_Armor_Machineable_Base">
+		<defName>FCP_Apparel_Combat_Armor_Shoulder_Pads_Light_Forest_Service</defName>
+		<description>Shoulder pads made from the same defensive polymer plates as the light combat armor. They strap on over the chest piece and give the shoulders an extra layer of protection. These are painted in the colors of the US Forest Service.</description>
+		<label>Forest Service Combat Armor Light Shoulder Pads</label>
+		<smeltable>false</smeltable>
+		<graphicData>
+			<texPath>Things/Apparel/Wasteland_Apparel/CombatArmorLightForestService/FCP_Combat_Armor_Shoulderpiece_Modular_Light_Forest_Service</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker IsNull="True" />
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<Mass>1.0</Mass>
+			<MarketValue>90</MarketValue>
+			<ArmorRating_Sharp>0.57</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.24</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.21</ArmorRating_Heat>
+			<Insulation_Cold>1</Insulation_Cold>
+			<Insulation_Heat>2</Insulation_Heat>
+			<EquipDelay>0.6</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Shoulders</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorLightForestService/FCP_Combat_Armor_Shoulderpiece_Modular_Light_Forest_Service</wornGraphicPath>
 			<layers>
 				<li>Shell</li>
 			</layers>
@@ -327,6 +423,49 @@
 		</comps>
 	</ThingDef>
 
+	<!-- Combat Armor Sturdy Shoulder Pads Forest Service -->
+
+	<ThingDef ParentName="FCP_Armor_Machineable_Base">
+		<defName>FCP_Apparel_Combat_Armor_Shoulder_Pads_Sturdy_Forest_Service</defName>
+		<description>Shoulder pads made from the same defensive polymer plates as the sturdy combat armor. They strap on over the chest piece and give the shoulders and arms an extra layer of protection. These are painted in the colors of the US Forest Service.</description>
+		<label>Forest Service Combat Armor Sturdy Shoulder Pads</label>
+		<smeltable>false</smeltable>
+		<graphicData>
+			<texPath>Things/Apparel/Wasteland_Apparel/CombatArmorLightForestService/FCP_Combat_Armor_Shoulderpiece_Modular_Light_Forest_Service</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker IsNull="True" />
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<Mass>1.5</Mass>
+			<MarketValue>160</MarketValue>
+			<ArmorRating_Sharp>0.57</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.23</ArmorRating_Heat>
+			<Insulation_Cold>2</Insulation_Cold>
+			<Insulation_Heat>2</Insulation_Heat>
+			<EquipDelay>0.6</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorLightForestService/FCP_Combat_Armor_Shoulderpiece_Modular_Light_Forest_Service</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>FCP_Combat_Armors</li>
+			</defaultOutfitTags>
+		</apparel>
+		<comps>
+			<li Class="FCP.Core.CompProperties_LabelColored">
+				<rarity>Rare</rarity>
+			</li>
+		</comps>
+	</ThingDef>
+
 	<!-- Combat Armor Heavy Shoulder Pads -->
 
 	<ThingDef ParentName="FCP_Armor_Machineable_Base">
@@ -367,6 +506,50 @@
 				<li>Hands</li>
 			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorHeavy/FCP_Combat_Armor_Shoulderpiece_Modular_Heavy</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>FCP_Combat_Armors</li>
+			</defaultOutfitTags>
+		</apparel>
+		<comps>
+			<li Class="FCP.Core.CompProperties_LabelColored">
+				<rarity>Rare</rarity>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- Combat Armor Heavy Shoulder Pads Forest Service -->
+
+	<ThingDef ParentName="FCP_Armor_Machineable_Base">
+		<defName>FCP_Apparel_Combat_Armor_Shoulder_Pads_Heavy_Forest_Service</defName>
+		<description>Shoulder pads made from the same defensive polymer plates as the heavy combat armor. They strap on over the chest piece and give the shoulders, arms and hands an extra layer of protection. These are painted in the colors of the US Forest Service.</description>
+		<label>Forest Service Combat Armor Heavy Shoulder Pads</label>
+		<smeltable>false</smeltable>
+		<graphicData>
+			<texPath>Things/Apparel/Wasteland_Apparel/CombatArmorHeavyForestService/FCP_Combat_Armor_Shoulderpiece_Modular_Heavy_Forest_Service</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker IsNull="True" />
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<Mass>2.0</Mass>
+			<MarketValue>250</MarketValue>
+			<ArmorRating_Sharp>0.61</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.29</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.27</ArmorRating_Heat>
+			<Insulation_Cold>2</Insulation_Cold>
+			<Insulation_Heat>3</Insulation_Heat>
+			<EquipDelay>0.6</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Hands</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Wasteland_Apparel/CombatArmorHeavyForestService/FCP_Combat_Armor_Shoulderpiece_Modular_Heavy_Forest_Service</wornGraphicPath>
 			<layers>
 				<li>Shell</li>
 			</layers>
